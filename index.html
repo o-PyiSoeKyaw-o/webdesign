@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo"><a href="index.html">Panel <span>X</span></a></div>
+            <ul class="navbar">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"><img src="images/slider1.jpg" alt=""></div>
+                    <div class="swiper-slide"><img src="images/slider2.jpg" alt=""></div>
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+        </section>
+
+        <section id="about_us">
+            <div class="about_container">
+                <div class="left">
+                    <img src="images/about_us.jpg" alt="">
+                </div>
+                
+                <div class="right">
+                    <small>About Us</small>
+                    <h1>Quality & Trust Since 2024</h1>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut dolore corporis in rem quasi qui expedita minus accusantium excepturi sequi aliquam enim perferendis, similique, adipisci incidunt tempore eveniet itaque autem!</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="service">
+            <div class="service_container">
+                <h1>Why shop with us?</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto necessitatibus commodi natus, iste animi quos voluptatum consequatur delectus ullam enim aspernatur iusto odio ut, est ipsa provident? Cupiditate, hic laboriosam?</p>
+                <div class="service_cards">
+                    <div class="card">
+                        <i class="fa-regular fa-truck"></i>
+                        <h2>Fast Delivery</h2>
+                        <p>Free shipping to all townships</p>
+                    </div>
+                    <div class="card">
+                        <i class="fa fa-shield"></i>
+                        <h2>Secure Payment</h2>
+                        <p>Your transactions are safe with our encrypted system.</p>
+                    </div>
+                    <div class="card">
+                        <i class="fa-regular fa-headphones"></i>
+                        <h2>24/7 Support</h2>
+                        <p>Our dedicated team is here to help you anytime.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;My website. All right reserve.</p>
+    </footer>
+
+    <script src="js/swiper-bundle.min.js"></script>
+
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            loop: true,
+            autoplay: {
+                delay: 3000,
+            },
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+        });
+    </script>
+
+</body>
+
+</html>

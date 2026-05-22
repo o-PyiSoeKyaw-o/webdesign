@@ -1,0 +1,363 @@
+:root {
+    --main-color: #fcfcfc;
+    --secondary-color: #808080;
+    --background-color: #f8f9fa;
+    --text-color: #ff0000;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+::selection {
+    background: var(--text-color);
+    color: var(--main-color);
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    width: 100%;
+}
+
+section{
+    padding: 3rem 0;
+}
+
+/* Navbar */
+header {
+    background-color: var(--background-color);
+    width: 100%;
+    height: 70px;
+    box-shadow: 0 2px 5px var(--secondary-color);
+    position: sticky;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 20px;
+    z-index: 1000;
+}
+
+nav {
+    width: 85%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar {
+    display: flex;
+    gap: 20px;
+    font-weight: bold;
+    list-style-type: none;
+}
+
+.navbar a {
+    color: var(--secondary-color);
+    position: relative;
+    padding: 10px 0;
+}
+
+.navbar a::after {
+    content: "";
+    width: 100%;
+    height: 3px;
+    left: 0;
+    position: absolute;
+    bottom: 0;
+    transition: .3s;
+}
+
+.navbar a:hover::after {
+    background-color: red;
+}
+
+.navbar .active::after {
+    width: 100%;
+    height: 3px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    background-color: red;
+}
+
+.logo a {
+    color: black;
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+.logo span {
+    color: var(--text-color);
+}
+
+/* Hero Section */
+#hero {
+    padding: 0;
+}
+.swiper {
+    width: 100%;
+    height: 100%;
+}
+
+.swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #444;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* About Section */
+#about_us {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+}
+
+.about_container {
+    width: 85%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    padding: 3rem 0;
+}
+
+.about_container small {
+    color: var(--text-color);
+    font-weight: bold;
+}
+
+.about_container h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+}
+
+.about_container p {
+    line-height: 1.5rem;
+    color: var(--secondary-color);
+}
+
+.about_container img {
+    border-radius: 12px;
+}
+
+.about_container .right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Service Section */
+#service {
+    display: flex;
+    justify-content: center;
+    background-color: var(--background-color);
+}
+
+.service_container {
+    text-align: center;
+    width: 85%;
+    height: fit-content;
+}
+
+.service_container h1 {
+    font-size: 45px;
+    margin-bottom: 1.5rem;
+}
+
+.service_container p {
+    color: var(--secondary-color);
+    line-height: 1.5rem;
+}
+
+.service_cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+    padding: 3rem 0;
+    gap: 2rem;
+}
+
+.service_cards .card {
+    border-radius: 12px;
+    box-shadow: 0 0 5px var(--secondary-color);
+    padding: 1.5rem 0;
+    line-height: 3rem;
+}
+
+.card i {
+    font-size: 5rem;
+    color: var(--text-color);
+}
+
+/* Product Container */
+#product {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.product_container {
+    width: 85%;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.product_container .card {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 0 5px var(--secondary-color);
+    padding: 5px;
+}
+
+.product_container img {
+    border-radius: 8px;
+}
+
+.product_container .details {
+    padding: 5px;
+    margin-top: 1rem;
+}
+
+.product_container .details small {
+    color: var(--secondary-color);
+}
+
+.product_container .details p {
+    color: var(--text-color);
+    margin-top: .5rem;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+/* Contact Section */
+#contact {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact_container {
+    width: 85%;
+    padding: 3rem 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.contact_container .left h1 {
+    font-size: 3rem;
+}
+
+.contact_container .left p {
+    color: var(--secondary-color);
+    margin-top: 2rem;
+    line-height: 1.5rem;
+}
+
+.contact_container form {
+    border: 2px solid var(--secondary-color);
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.contact_container .first {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.contact_container input,
+.contact_container textarea{
+    /* padding: 15px; */
+    width: 100%;
+    margin: 20px 0 15px;
+    font-weight: bold;
+    border: 0;
+    border-bottom: 2px solid black;
+}
+
+.contact_container input:focus,
+.contact_container textarea:focus {
+    outline: 0;
+}
+
+.contact_container textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.contact_container button {
+    width: 100%;
+    background-color: var(--text-color);
+    color: var(--background-color);
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* footer */
+footer {
+    width: 100%;
+    height: 80px;
+    background-color: black;
+    color: var(--background-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 850px) {
+    .about_container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact_container {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+}
+
+@media (max-width: 500px) {
+    section {
+        padding: 3rem 1rem;
+    }
+
+    .about_container {
+        width: 100%;
+    }
+
+    .service_container {
+        width: 100%;
+    }
+
+    .product_container {
+        width: 100%;
+    }
+
+    .contact_container {
+        width: 100%;
+    }
+}
